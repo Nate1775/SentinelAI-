@@ -1,2 +1,2 @@
 # SentinelAI-
-Adaptive Training &amp; Readiness Platform
+AI-driven Training & Readiness Platform prototype
